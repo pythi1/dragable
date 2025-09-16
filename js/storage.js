@@ -1,5 +1,3 @@
-// LocalStorage wrapper
-
 const STORAGE_KEY = "kanban-tasks";
 
 export function saveTasks(tasks) {

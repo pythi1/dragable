@@ -1,7 +1,7 @@
 import { createElement } from "./dom.js";
 
 export function renderBoard(tasks) {
-  // Clear all lists
+
   document.querySelectorAll(".task-list").forEach(list => (list.innerHTML = ""));
 
   tasks.forEach(task => {

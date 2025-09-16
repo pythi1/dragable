@@ -1,4 +1,3 @@
-// Entry point
 import { saveTasks, loadTasks } from "./storage.js";
 import { renderBoard } from "./render.js";
 import { enableDragDrop } from "./dragdrop.js";

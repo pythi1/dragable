@@ -1,5 +1,3 @@
-// DOM helper utilities
-
 export function createElement(tag, options = {}) {
   const el = document.createElement(tag);
   if (options.className) el.className = options.className;
